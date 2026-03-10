@@ -1,15 +1,17 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@/services/db";
+import { prisma } from "@/services/db";
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
   try {
-    const db = await getDb();
-    
-    const history = await db.all(
-      "SELECT * FROM RecommendationHistory WHERE selectedMenu IS NOT NULL ORDER BY createdAt DESC LIMIT 10"
-    );
+    const history = await prisma.recommendationHistory.findMany({
+      where: {
+        selectedMenu: { not: null }
+      },
+      orderBy: { createdAt: 'desc' },
+      take: 10
+    });
 
     return NextResponse.json(history);
   } catch (error) {

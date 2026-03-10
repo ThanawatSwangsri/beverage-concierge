@@ -7,7 +7,7 @@ generator client {
 
 datasource db {
   provider = "sqlite"
-  url      = "file:./dev.db"
+  url      = "file:../database.sqlite"
 }
 
 model RecommendationHistory {
@@ -18,4 +18,39 @@ model RecommendationHistory {
   feedback            String?
   timeTakenMs         Int?
   createdAt           DateTime @default(now())
+}
+
+model DrinkMenu {
+  id              String            @id @default(cuid())
+  name            String
+  category        String
+  description     String?
+  sweetnessLevel  Int?
+  caffeineLevel   Int?
+  containsMilk    Boolean           @default(false)
+  imageUrl        String?
+  createdAt       DateTime          @default(now())
+  ingredients     DrinkIngredient[]
+}
+
+model Ingredient {
+  id            String            @id @default(cuid())
+  name          String
+  description   String?
+  allergenNote  String?
+  createdAt     DateTime          @default(now())
+  drinks        DrinkIngredient[]
+}
+
+model DrinkIngredient {
+  id           String      @id @default(cuid())
+  menuId       String
+  ingredientId String
+  amountNote   String?
+  isOptional   Boolean     @default(false)
+  
+  menu         DrinkMenu   @relation(fields: [menuId], references: [id], onDelete: Cascade)
+  ingredient   Ingredient  @relation(fields: [ingredientId], references: [id], onDelete: Cascade)
+
+  @@unique([menuId, ingredientId])
 }

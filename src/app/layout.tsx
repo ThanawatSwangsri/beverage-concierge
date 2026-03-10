@@ -9,7 +9,7 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  title: "Beverage Concierge AI",
+  title: "SmartSip AI",
   description: "AI ผู้ช่วยแนะนำเครื่องดื่มที่เหมาะกับคุณ",
 };
 
