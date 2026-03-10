@@ -34,3 +34,35 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+---
+
+# Team Attribution
+
+## นายธนวัตน์ สว่างศรี — Website Development 
+
+Responsibilities:
+- พัฒนาเว็บไซต์ของโปรเจกต์
+- ใช้เครื่องมือ AI เพื่อช่วยในการสร้างและพัฒนาโค้ด
+- ออกแบบและพัฒนาโครงสร้างหน้าเว็บไซต์
+- พัฒนาหน้าสำหรับรับข้อมูลจากผู้ใช้และแสดงผลลัพธ์
+
+---
+
+##  นายณัฐกฤต ศิริภาพ — Database Development
+
+Responsibilities:
+- สร้างและจัดการข้อมูลเมนูเครื่องดื่ม
+- จัดการการเชื่อมต่อระหว่างเว็บไซต์และฐานข้อมูล
+
+---
+
+## นายภูมิพัฒน์คำหาญ — Problem Statement & Presentation
+
+Responsibilities:
+- จัดทำ Problem Statement ของโปรเจกต์
+- วิเคราะห์ปัญหาและกำหนดแนวทางของระบบ
+- จัดทำสไลด์สำหรับการนำเสนอโปรเจกต์
+- เตรียมเนื้อหาและโครงสร้างสำหรับการพรีเซนต์
+---
